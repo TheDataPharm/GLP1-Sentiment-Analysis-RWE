@@ -1,0 +1,9 @@
+# Ignore data files
+data/
+*.csv
+*.tsv
+
+# Ignore system files
+.DS_Store
+__pycache__/
+*.ipynb_checkpoints/
